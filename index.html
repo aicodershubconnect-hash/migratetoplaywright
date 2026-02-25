@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QA Elite | Professional Automation Testing Services</title>
+  <meta name="description" content="Complete automation testing frameworks — Playwright, Cypress, Appium, JMeter/k6. Selenium migration, CI/CD, training & more. ₹50,000 for 100 test cases." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-icon-wrap">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <polygon points="14,2 26,8 26,20 14,26 2,20 2,8" stroke="url(#logoGrad)" stroke-width="2" fill="none"/>
+            <polygon points="14,7 21,11 21,17 14,21 7,17 7,11" fill="url(#logoGrad)" opacity="0.3"/>
+            <circle cx="14" cy="14" r="3" fill="url(#logoGrad)"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="2" y1="2" x2="26" y2="26">
+                <stop offset="0%" stop-color="#6c63ff"/>
+                <stop offset="100%" stop-color="#00d4ff"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">QA<span class="logo-accent">Elite</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#why-us" class="nav-link">Why Us</a></li>
+        <li><a href="#tech-stack" class="nav-link">Tech Stack</a></li>
+        <li><a href="#training" class="nav-link">Training</a></li>
+        <li><a href="#contact" class="nav-cta-btn">Get Started <i class="fas fa-arrow-right"></i></a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-content">
+      <div class="hero-badge" data-aos="fade-down" data-aos-delay="100">
+        <span class="badge-pulse"></span>
+        <span>🚀 &nbsp;Professional Automation Testing</span>
+      </div>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+        <span class="title-line">World-Class</span>
+        <span class="title-gradient">Automation Testing</span>
+        <span class="title-line">Frameworks</span>
+      </h1>
+      <p class="hero-desc" data-aos="fade-up" data-aos-delay="320">
+        From Selenium migration to cutting-edge <strong>Playwright + TypeScript</strong> frameworks,
+        CI/CD pipelines, mobile automation with Appium, and performance testing with JMeter &amp; k6 —
+        complete QA solutions at unbeatable prices.
+      </p>
+      <div class="hero-cta" data-aos="fade-up" data-aos-delay="440">
+        <a href="#pricing" class="btn btn-primary">
+          <span>Complete Framework at ₹50K</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#services" class="btn btn-ghost">
+          <span>Explore Services</span>
+          <i class="fas fa-chevron-down"></i>
+        </a>
+      </div>
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="560">
+        <div class="hero-stat-item">
+          <span class="hstat-num">7+</span>
+          <span class="hstat-label">Years Experience</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hero-stat-item">
+          <span class="hstat-num">150+</span>
+          <span class="hstat-label">Projects Delivered</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hero-stat-item">
+          <span class="hstat-num">500+</span>
+          <span class="hstat-label">QAs Trained</span>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hero-stat-item">
+          <span class="hstat-num">98%</span>
+          <span class="hstat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" data-aos="fade-up" data-aos-delay="700">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===================== TICKER ===================== -->
+  <div class="ticker-strip">
+    <div class="ticker-track">
+      <span>Playwright</span><span class="ticker-dot">✦</span>
+      <span>Cypress</span><span class="ticker-dot">✦</span>
+      <span>TypeScript</span><span class="ticker-dot">✦</span>
+      <span>Selenium Migration</span><span class="ticker-dot">✦</span>
+      <span>CI/CD Pipelines</span><span class="ticker-dot">✦</span>
+      <span>Appium</span><span class="ticker-dot">✦</span>
+      <span>WebdriverIO</span><span class="ticker-dot">✦</span>
+      <span>JMeter</span><span class="ticker-dot">✦</span>
+      <span>k6</span><span class="ticker-dot">✦</span>
+      <span>GitHub Actions</span><span class="ticker-dot">✦</span>
+      <span>Jenkins</span><span class="ticker-dot">✦</span>
+      <span>Docker</span><span class="ticker-dot">✦</span>
+      <span>Allure Reports</span><span class="ticker-dot">✦</span>
+      <!-- duplicate for seamless loop -->
+      <span>Playwright</span><span class="ticker-dot">✦</span>
+      <span>Cypress</span><span class="ticker-dot">✦</span>
+      <span>TypeScript</span><span class="ticker-dot">✦</span>
+      <span>Selenium Migration</span><span class="ticker-dot">✦</span>
+      <span>CI/CD Pipelines</span><span class="ticker-dot">✦</span>
+      <span>Appium</span><span class="ticker-dot">✦</span>
+      <span>WebdriverIO</span><span class="ticker-dot">✦</span>
+      <span>JMeter</span><span class="ticker-dot">✦</span>
+      <span>k6</span><span class="ticker-dot">✦</span>
+      <span>GitHub Actions</span><span class="ticker-dot">✦</span>
+      <span>Jenkins</span><span class="ticker-dot">✦</span>
+      <span>Docker</span><span class="ticker-dot">✦</span>
+      <span>Allure Reports</span><span class="ticker-dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Complete <span class="gradient-text">QA Solutions</span></h2>
+        <p class="section-desc">End-to-end automation testing services tailored for modern software teams</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="sc-top">
+            <div class="sc-icon sc-icon-1"><i class="fas fa-code"></i></div>
+            <span class="sc-badge">Most Popular</span>
+          </div>
+          <h3>Playwright Framework<br>from Scratch</h3>
+          <p>Complete TypeScript-based Playwright framework with Page Object Model, parallel execution, test reporting, screenshots, and videos.</p>
+          <ul class="sc-list">
+            <li><i class="fas fa-check-circle"></i> TypeScript + Playwright Setup</li>
+            <li><i class="fas fa-check-circle"></i> Page Object Model (POM)</li>
+            <li><i class="fas fa-check-circle"></i> HTML Reports &amp; Tracing</li>
+            <li><i class="fas fa-check-circle"></i> Parallel Execution</li>
+            <li><i class="fas fa-check-circle"></i> Environment Config</li>
+          </ul>
+          <a href="#contact" class="sc-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="140">
+          <div class="sc-top">
+            <div class="sc-icon sc-icon-2"><i class="fas fa-exchange-alt"></i></div>
+          </div>
+          <h3>Selenium → Playwright<br>Migration</h3>
+          <p>Seamlessly migrate legacy Selenium test suites to modern Playwright with TypeScript — faster, more reliable, and future-proof.</p>
+          <ul class="sc-list">
+            <li><i class="fas fa-check-circle"></i> Full Codebase Analysis</li>
+            <li><i class="fas fa-check-circle"></i> Automated Migration Strategy</li>
+            <li><i class="fas fa-check-circle"></i> Zero Test Coverage Loss</li>
+            <li><i class="fas fa-check-circle"></i> Performance Benchmarking</li>
+            <li><i class="fas fa-check-circle"></i> Post-Migration Support</li>
+          </ul>
+          <a href="#contact" class="sc-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="sc-top">
+            <div class="sc-icon sc-icon-3"><i class="fas fa-infinity"></i></div>
+          </div>
+          <h3>CI/CD Pipeline<br>Setup</h3>
+          <p>Full DevOps integration with GitHub Actions, Jenkins, GitLab CI, or Azure DevOps — automated tests run on every commit.</p>
+          <ul class="sc-list">
+            <li><i class="fas fa-check-circle"></i> GitHub Actions / Jenkins</li>
+            <li><i class="fas fa-check-circle"></i> Automated Test Triggers</li>
+            <li><i class="fas fa-check-circle"></i> Slack &amp; Email Alerts</li>
+            <li><i class="fas fa-check-circle"></i> Docker Integration</li>
+            <li><i class="fas fa-check-circle"></i> Reports on Each Run</li>
+          </ul>
+          <a href="#contact" class="sc-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="260">
+          <div class="sc-top">
+            <div class="sc-icon sc-icon-4"><i class="fas fa-tools"></i></div>
+          </div>
+          <h3>Custom Utilities<br>&amp; Helpers</h3>
+          <p>Bespoke test utilities, reusable helpers, custom commands, and library components designed for your application's architecture.</p>
+          <ul class="sc-list">
+            <li><i class="fas fa-check-circle"></i> Custom Page Objects</li>
+            <li><i class="fas fa-check-circle"></i> API Utility Wrappers</li>
+            <li><i class="fas fa-check-circle"></i> Test Data Generators</li>
+            <li><i class="fas fa-check-circle"></i> Database Helpers</li>
+            <li><i class="fas fa-check-circle"></i> Smart Wait Mechanisms</li>
+          </ul>
+          <a href="#contact" class="sc-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="320">
+          <div class="sc-top">
+            <div class="sc-icon sc-icon-5"><i class="fas fa-mobile-alt"></i></div>
+          </div>
+          <h3>Mobile Automation<br>with Appium</h3>
+          <p>Native and hybrid mobile automation for iOS &amp; Android using Appium with WebdriverIO — real devices and simulators.</p>
+          <ul class="sc-list">
+            <li><i class="fas fa-check-circle"></i> Appium + WebdriverIO</li>
+            <li><i class="fas fa-check-circle"></i> iOS &amp; Android Coverage</li>
+            <li><i class="fas fa-check-circle"></i> Real Device Testing</li>
+            <li><i class="fas fa-check-circle"></i> Gestures &amp; Multi-touch</li>
+            <li><i class="fas fa-check-circle"></i> BrowserStack Integration</li>
+          </ul>
+          <a href="#contact" class="sc-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="service-card" data-aos="fade-up" data-aos-delay="380">
+          <div class="sc-top">
+            <div class="sc-icon sc-icon-6"><i class="fas fa-tachometer-alt"></i></div>
+          </div>
+          <h3>Performance Testing<br>JMeter &amp; k6</h3>
+          <p>Load, stress, spike, and soak testing with JMeter and k6 — identify bottlenecks before your users do, with Grafana dashboards.</p>
+          <ul class="sc-list">
+            <li><i class="fas fa-check-circle"></i> JMeter / k6 Frameworks</li>
+            <li><i class="fas fa-check-circle"></i> Load &amp; Stress Testing</li>
+            <li><i class="fas fa-check-circle"></i> Spike &amp; Soak Testing</li>
+            <li><i class="fas fa-check-circle"></i> Grafana Dashboards</li>
+            <li><i class="fas fa-check-circle"></i> Detailed Analytics</li>
+          </ul>
+          <a href="#contact" class="sc-link">Get Started <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <section class="stats-section">
+    <div class="stats-bg-glow"></div>
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="80">
+          <div class="stat-icon-wrap"><i class="fas fa-trophy"></i></div>
+          <div class="stat-num-row">
+            <span class="stat-counter" data-target="7">0</span>
+            <span class="stat-suffix">+</span>
+          </div>
+          <div class="stat-label">Years of Expertise</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="180">
+          <div class="stat-icon-wrap"><i class="fas fa-layer-group"></i></div>
+          <div class="stat-num-row">
+            <span class="stat-counter" data-target="150">0</span>
+            <span class="stat-suffix">+</span>
+          </div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="280">
+          <div class="stat-icon-wrap"><i class="fas fa-users"></i></div>
+          <div class="stat-num-row">
+            <span class="stat-counter" data-target="500">0</span>
+            <span class="stat-suffix">+</span>
+          </div>
+          <div class="stat-label">QAs Trained</div>
+        </div>
+        <div class="stat-card" data-aos="zoom-in" data-aos-delay="380">
+          <div class="stat-icon-wrap"><i class="fas fa-star"></i></div>
+          <div class="stat-num-row">
+            <span class="stat-counter" data-target="98">0</span>
+            <span class="stat-suffix">%</span>
+          </div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRICING ===================== -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-title">Transparent <span class="gradient-text">Pricing</span></h2>
+        <p class="section-desc">Industry-leading quality at the most competitive rates in the market — no hidden fees, ever</p>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="pc-header">
+            <div class="pc-icon"><i class="fas fa-rocket"></i></div>
+            <h3>Starter</h3>
+            <p class="pc-tagline">Perfect for small teams getting started</p>
+          </div>
+          <div class="pc-price">
+            <span class="pc-currency">₹</span>
+            <span class="pc-amount">25,000</span>
+          </div>
+          <p class="pc-unit">50 Test Cases</p>
+          <ul class="pc-features">
+            <li class="yes"><i class="fas fa-check"></i> Playwright Framework Setup</li>
+            <li class="yes"><i class="fas fa-check"></i> 50 Automated Test Cases</li>
+            <li class="yes"><i class="fas fa-check"></i> Basic CI/CD Integration</li>
+            <li class="yes"><i class="fas fa-check"></i> HTML Test Reports</li>
+            <li class="yes"><i class="fas fa-check"></i> 1 Month Support</li>
+            <li class="no"><i class="fas fa-times"></i> Custom Utilities</li>
+            <li class="no"><i class="fas fa-times"></i> Team Training Sessions</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-pricing">Get Started</a>
+        </div>
+
+        <div class="pricing-card pricing-featured" data-aos="fade-up" data-aos-delay="220">
+          <div class="pc-popular">⭐ Most Popular</div>
+          <div class="pc-header">
+            <div class="pc-icon"><i class="fas fa-crown"></i></div>
+            <h3>Professional</h3>
+            <p class="pc-tagline">Complete automation solution</p>
+          </div>
+          <div class="pc-price">
+            <span class="pc-currency">₹</span>
+            <span class="pc-amount">50,000</span>
+          </div>
+          <p class="pc-unit">100 Test Cases — Complete Framework from Scratch</p>
+          <ul class="pc-features">
+            <li class="yes"><i class="fas fa-check"></i> Full Playwright TS Framework</li>
+            <li class="yes"><i class="fas fa-check"></i> 100 Automated Test Cases</li>
+            <li class="yes"><i class="fas fa-check"></i> Complete CI/CD Pipeline</li>
+            <li class="yes"><i class="fas fa-check"></i> Custom Utilities &amp; Helpers</li>
+            <li class="yes"><i class="fas fa-check"></i> Advanced Allure Reporting</li>
+            <li class="yes"><i class="fas fa-check"></i> Team Training Included</li>
+            <li class="yes"><i class="fas fa-check"></i> 3 Months Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary-pricing">Get Complete Framework</a>
+        </div>
+
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="340">
+          <div class="pc-header">
+            <div class="pc-icon"><i class="fas fa-building"></i></div>
+            <h3>Enterprise</h3>
+            <p class="pc-tagline">For large-scale organizations</p>
+          </div>
+          <div class="pc-price">
+            <span class="pc-currency"></span>
+            <span class="pc-amount" style="font-size:2.2rem;">Custom</span>
+          </div>
+          <p class="pc-unit">Unlimited Scope</p>
+          <ul class="pc-features">
+            <li class="yes"><i class="fas fa-check"></i> Multi-Framework (Web+Mobile+Perf)</li>
+            <li class="yes"><i class="fas fa-check"></i> Unlimited Test Cases</li>
+            <li class="yes"><i class="fas fa-check"></i> Dedicated QA Engineer</li>
+            <li class="yes"><i class="fas fa-check"></i> Priority 24/7 Support</li>
+            <li class="yes"><i class="fas fa-check"></i> Quarterly Workshops</li>
+            <li class="yes"><i class="fas fa-check"></i> On-site / Remote Options</li>
+            <li class="yes"><i class="fas fa-check"></i> 12 Months Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-pricing">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY CHOOSE US ===================== -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">The <span class="gradient-text">QA Elite</span> Advantage</h2>
+        <p class="section-desc">We don't just write tests — we engineer quality into your software DNA</p>
+      </div>
+      <div class="why-grid">
+
+        <div class="why-card" data-aos="fade-up" data-aos-delay="80">
+          <div class="why-icon why-icon-1"><i class="fas fa-medal"></i></div>
+          <h3>7+ Years of Mastery</h3>
+          <p>Our engineers are battle-hardened professionals with deep expertise in every major automation tool and testing framework available today. No juniors — only veterans.</p>
+        </div>
+
+        <div class="why-card" data-aos="fade-up" data-aos-delay="140">
+          <div class="why-icon why-icon-2"><i class="fas fa-bolt"></i></div>
+          <h3>Playwright &amp; Cypress Experts</h3>
+          <p>We are among the top specialists in both Playwright and Cypress — ensuring your team gets frameworks that are blazing fast, stable, and fully future-proof.</p>
+        </div>
+
+        <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-icon why-icon-3"><i class="fas fa-rupee-sign"></i></div>
+          <h3>Unbeatable Pricing</h3>
+          <p>₹50,000 for a complete 100 test-case framework including CI/CD, custom utilities, and team training. Pure value, zero hidden costs, maximum ROI.</p>
+        </div>
+
+        <div class="why-card" data-aos="fade-up" data-aos-delay="260">
+          <div class="why-icon why-icon-4"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Comprehensive Training</h3>
+          <p>We don't just deliver a framework — we empower your QA team to own it. Hands-on training sessions, documentation, and ongoing mentorship included.</p>
+        </div>
+
+        <div class="why-card" data-aos="fade-up" data-aos-delay="320">
+          <div class="why-icon why-icon-5"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Full-Stack QA Coverage</h3>
+          <p>Web automation, mobile (Appium + WebdriverIO), and performance (JMeter/k6) — we cover every dimension of software quality from one place.</p>
+        </div>
+
+        <div class="why-card" data-aos="fade-up" data-aos-delay="380">
+          <div class="why-icon why-icon-6"><i class="fas fa-headset"></i></div>
+          <h3>Post-Delivery Support</h3>
+          <p>Our relationship doesn't end at delivery. Dedicated post-project support, bug fixes, framework updates, and quarterly health checks included.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TECH STACK ===================== -->
+  <section class="tech-stack" id="tech-stack">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Technologies</span>
+        <h2 class="section-title">Our <span class="gradient-text">Tech Arsenal</span></h2>
+        <p class="section-desc">Mastery across the full spectrum of modern testing technologies</p>
+      </div>
+      <div class="tech-grid">
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="60">
+          <div class="tech-logo-box t-purple"><span class="t-text">PW</span></div>
+          <span class="tech-name">Playwright</span>
+          <span class="tech-tag">Web Automation</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="tech-logo-box t-green"><i class="fas fa-leaf"></i></div>
+          <span class="tech-name">Cypress</span>
+          <span class="tech-tag">E2E Testing</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="140">
+          <div class="tech-logo-box t-blue"><span class="t-text">TS</span></div>
+          <span class="tech-name">TypeScript</span>
+          <span class="tech-tag">Type-Safe Code</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="180">
+          <div class="tech-logo-box t-orange"><i class="fas fa-spider"></i></div>
+          <span class="tech-name">Selenium</span>
+          <span class="tech-tag">Legacy Migration</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="220">
+          <div class="tech-logo-box t-teal"><i class="fas fa-mobile-alt"></i></div>
+          <span class="tech-name">Appium</span>
+          <span class="tech-tag">Mobile Testing</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="260">
+          <div class="tech-logo-box t-yellow"><span class="t-text">WD</span></div>
+          <span class="tech-name">WebdriverIO</span>
+          <span class="tech-tag">Mobile Framework</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="tech-logo-box t-red"><i class="fas fa-tachometer-alt"></i></div>
+          <span class="tech-name">JMeter</span>
+          <span class="tech-tag">Performance</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="340">
+          <div class="tech-logo-box t-pink"><span class="t-text">k6</span></div>
+          <span class="tech-name">k6</span>
+          <span class="tech-tag">Load Testing</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="380">
+          <div class="tech-logo-box t-cyan"><i class="fab fa-docker"></i></div>
+          <span class="tech-name">Docker</span>
+          <span class="tech-tag">Containerization</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="420">
+          <div class="tech-logo-box t-dark"><i class="fab fa-github"></i></div>
+          <span class="tech-name">GitHub Actions</span>
+          <span class="tech-tag">CI/CD</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="460">
+          <div class="tech-logo-box t-brown"><i class="fab fa-jenkins"></i></div>
+          <span class="tech-name">Jenkins</span>
+          <span class="tech-tag">CI/CD</span>
+        </div>
+
+        <div class="tech-card" data-aos="zoom-in" data-aos-delay="500">
+          <div class="tech-logo-box t-indigo"><i class="fas fa-chart-bar"></i></div>
+          <span class="tech-name">Allure Reports</span>
+          <span class="tech-tag">Reporting</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRAINING ===================== -->
+  <section class="training" id="training">
+    <div class="container">
+      <div class="training-layout">
+
+        <div class="training-content" data-aos="fade-right" data-aos-delay="100">
+          <span class="section-tag">Training Program</span>
+          <h2 class="section-title">Empower Your<br><span class="gradient-text">QA Team</span></h2>
+          <p class="training-desc">We provide hands-on, practical training to your company's QA engineers — transforming them from manual testers to confident automation experts.</p>
+          <div class="modules-list">
+            <div class="module-item">
+              <div class="module-num">01</div>
+              <div class="module-body">
+                <h4>Playwright Fundamentals</h4>
+                <p>Setup, locators, assertions, and best practices with TypeScript</p>
+              </div>
+            </div>
+            <div class="module-item">
+              <div class="module-num">02</div>
+              <div class="module-body">
+                <h4>Page Object Model &amp; Architecture</h4>
+                <p>Scalable framework design patterns for large-scale projects</p>
+              </div>
+            </div>
+            <div class="module-item">
+              <div class="module-num">03</div>
+              <div class="module-body">
+                <h4>CI/CD &amp; DevOps Integration</h4>
+                <p>GitHub Actions, Jenkins, Docker, and automated pipelines</p>
+              </div>
+            </div>
+            <div class="module-item">
+              <div class="module-num">04</div>
+              <div class="module-body">
+                <h4>API &amp; Mobile Testing</h4>
+                <p>REST API testing and Appium mobile automation hands-on</p>
+              </div>
+            </div>
+            <div class="module-item">
+              <div class="module-num">05</div>
+              <div class="module-body">
+                <h4>Performance Testing with k6</h4>
+                <p>Load scripts, thresholds, and performance metrics analysis</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary" style="margin-top:2.5rem">
+            <span>Request Training</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="training-visual" data-aos="fade-left" data-aos-delay="200">
+          <div class="terminal-window">
+            <div class="term-header">
+              <div class="term-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="term-title">playwright.config.ts</span>
+            </div>
+            <div class="term-body" id="codeDisplay">
+              <div class="code-line"><span class="ck">import</span> <span class="cb">{</span> defineConfig, devices <span class="cb">}</span> <span class="ck">from</span> <span class="cs">'@playwright/test'</span><span class="cp">;</span></div>
+              <br/>
+              <div class="code-line"><span class="ck">export default</span> defineConfig<span class="cb">({</span></div>
+              <div class="code-line i1"><span class="cp">testDir</span><span class="cc">:</span> <span class="cs">'./tests'</span><span class="cp">,</span></div>
+              <div class="code-line i1"><span class="cp">fullyParallel</span><span class="cc">:</span> <span class="cn">true</span><span class="cp">,</span></div>
+              <div class="code-line i1"><span class="cp">retries</span><span class="cc">:</span> <span class="cn">2</span><span class="cp">,</span></div>
+              <div class="code-line i1"><span class="cp">reporter</span><span class="cc">:</span> <span class="cs">'html'</span><span class="cp">,</span></div>
+              <div class="code-line i1"><span class="cp">use</span><span class="cc">:</span> <span class="cb">{</span></div>
+              <div class="code-line i2"><span class="cp">baseURL</span><span class="cc">:</span> <span class="cs">'https://your-app.com'</span><span class="cp">,</span></div>
+              <div class="code-line i2"><span class="cp">screenshot</span><span class="cc">:</span> <span class="cs">'only-on-failure'</span><span class="cp">,</span></div>
+              <div class="code-line i2"><span class="cp">video</span><span class="cc">:</span> <span class="cs">'retain-on-failure'</span><span class="cp">,</span></div>
+              <div class="code-line i2"><span class="cp">trace</span><span class="cc">:</span> <span class="cs">'on-first-retry'</span><span class="cp">,</span></div>
+              <div class="code-line i1"><span class="cb">},</span></div>
+              <div class="code-line i1"><span class="cp">projects</span><span class="cc">:</span> <span class="cb">[</span></div>
+              <div class="code-line i2"><span class="cb">{</span> <span class="cp">name</span><span class="cc">:</span> <span class="cs">'chromium'</span> <span class="cb">}</span><span class="cp">,</span></div>
+              <div class="code-line i2"><span class="cb">{</span> <span class="cp">name</span><span class="cc">:</span> <span class="cs">'firefox'</span> <span class="cb">}</span><span class="cp">,</span></div>
+              <div class="code-line i2"><span class="cb">{</span> <span class="cp">name</span><span class="cc">:</span> <span class="cs">'webkit'</span> <span class="cb">}</span><span class="cp">,</span></div>
+              <div class="code-line i1"><span class="cb">],</span></div>
+              <div class="code-line"><span class="cb">})</span><span class="cp">;</span></div>
+              <div class="term-cursor"></div>
+            </div>
+          </div>
+          <div class="terminal-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Start Your <span class="gradient-text">QA Journey</span></h2>
+        <p class="section-desc">Tell us about your project and we'll get back to you within 24 hours</p>
+      </div>
+      <div class="contact-layout">
+
+        <div class="contact-left" data-aos="fade-right" data-aos-delay="100">
+          <div class="contact-info-card">
+            <h3>Let's Build Something Great</h3>
+            <p>Ready to transform your QA process? Reach out via any channel — we're here to help.</p>
+            <div class="contact-items">
+              <div class="ci-item">
+                <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                <div class="ci-text">
+                  <span class="ci-label">Email Us</span>
+                  <span class="ci-val">hello@qaelite.in</span>
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+                <div class="ci-text">
+                  <span class="ci-label">Call Us</span>
+                  <span class="ci-val">+91 98765 43210</span>
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-icon" style="background: linear-gradient(135deg,#25D366,#128C7E);"><i class="fab fa-whatsapp"></i></div>
+                <div class="ci-text">
+                  <span class="ci-label">WhatsApp</span>
+                  <span class="ci-val">+91 98765 43210</span>
+                </div>
+              </div>
+              <div class="ci-item">
+                <div class="ci-icon" style="background: linear-gradient(135deg,#f09433,#e6683c,#dc2743);"><i class="fab fa-instagram"></i></div>
+                <div class="ci-text">
+                  <span class="ci-label">Instagram</span>
+                  <span class="ci-val">@qaelite.in</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right" data-aos="fade-left" data-aos-delay="200">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Your Name <span class="req">*</span></label>
+                <input type="text" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label>Email Address <span class="req">*</span></label>
+                <input type="email" placeholder="john@company.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Company Name</label>
+              <input type="text" placeholder="Your Company Pvt. Ltd." />
+            </div>
+            <div class="form-group">
+              <label>Service Required</label>
+              <select>
+                <option>Playwright Framework from Scratch</option>
+                <option>Selenium to Playwright Migration</option>
+                <option>CI/CD Pipeline Setup</option>
+                <option>Mobile Automation (Appium + WebdriverIO)</option>
+                <option>Performance Testing (JMeter / k6)</option>
+                <option>QA Team Training</option>
+                <option>Complete Package — All Services</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Project Details <span class="req">*</span></label>
+              <textarea rows="4" placeholder="Tell us about your project scope, tech stack, number of test cases required..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo" style="margin-bottom:1.2rem;display:inline-flex;">
+            <div class="logo-icon-wrap">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <polygon points="14,2 26,8 26,20 14,26 2,20 2,8" stroke="url(#lg2)" stroke-width="2" fill="none"/>
+                <polygon points="14,7 21,11 21,17 14,21 7,17 7,11" fill="url(#lg2)" opacity="0.3"/>
+                <circle cx="14" cy="14" r="3" fill="url(#lg2)"/>
+                <defs>
+                  <linearGradient id="lg2" x1="2" y1="2" x2="26" y2="26">
+                    <stop offset="0%" stop-color="#6c63ff"/>
+                    <stop offset="100%" stop-color="#00d4ff"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <span class="logo-text">QA<span class="logo-accent">Elite</span></span>
+          </a>
+          <p>Professional automation testing services — frameworks that scale, migrations that work, and training that transforms teams.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Playwright Framework</a></li>
+            <li><a href="#services">Selenium Migration</a></li>
+            <li><a href="#services">CI/CD Setup</a></li>
+            <li><a href="#services">Mobile Automation</a></li>
+            <li><a href="#services">Performance Testing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#why-us">About Us</a></li>
+            <li><a href="#training">Training</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#tech-stack">Tech Stack</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Get automation tips, framework updates, and testing insights.</p>
+          <div class="nl-form">
+            <input type="email" placeholder="your@email.com" />
+            <button type="button"><i class="fas fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 QA Elite. All rights reserved. Built with ❤️ for QA excellence.</p>
+        <div class="fb-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span>Message sent! We'll be in touch within 24 hours.</span>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
